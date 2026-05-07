@@ -7,7 +7,7 @@ export default function Info() {
 
       <Text style={styles.subHeading}>How to use the app:</Text>
 
-      <Text style={styles.explain}>Explanation</Text>
+      <Text style={styles.explain}>You can add a task and then when completed you can tick it off. Also, it will save your added tasks so it's easier to put in repeated tasks!</Text>
     </View>
   )
 }
