@@ -33,6 +33,6 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     colour: "#000000",
     fontSize: 18,
-    bottom: 30,
+    top: 30,
   },
 })
