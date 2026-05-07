@@ -1,6 +1,7 @@
-import { StyleSheet, View, Text, Button, Alert } from "react-native"
+import { StyleSheet, View, Text, Button, Alert, Image } from "react-native"
 import AsyncStorage from "@react-native-async-storage/async-storage"
 import { useEffect, useState } from "react"
+
 
 export default function Tasks() {
 
